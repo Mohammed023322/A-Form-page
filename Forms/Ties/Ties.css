@@ -1,0 +1,56 @@
+body {
+  font-family: cursive;
+  min-height: 94vh;
+  background-image: url("../photos/gray.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#mg {
+  float: right;
+  transform: translateY(-90px);
+  margin-right: 20px;
+}
+.ties1 {
+  margin-top: 12px;
+}
+.ties1-l {
+  font-size: 18px;
+}
+.ties1-l:hover {
+  cursor: pointer;
+  background-color: #f4f4f4;
+}
+strong {
+  color: rgb(150, 150, 150);
+}
+#grid {
+  overflow: auto;
+  display: grid;
+  grid: auto / 460px 460px 460px;
+}
+#submit {
+  color: black;
+  margin-left: 20px;
+  margin-top: 20px;
+  font-size: 18px;
+  padding: 7px 20px 7px 20px;
+  border-radius: 10px;
+  background-color: #ffb700f1;
+  font-family: cursive;
+  border: none;
+  position: sticky;
+}
+#submit:hover {
+  border-radius: 13px;
+  padding: 8px 21px 8px 21px ;
+  font-weight: bold;
+  background-color: #ffaa00dd;
+  cursor: pointer;
+}
+legend {
+  font-size: 18px;
+}
+fieldset {
+  height: 360px;
+}

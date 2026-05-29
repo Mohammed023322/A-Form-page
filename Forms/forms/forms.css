@@ -1,0 +1,98 @@
+body {
+  min-height: 94vh;
+  background-image: url("../photos/gray.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+h1 {
+  color: rgba(255, 255, 255, 0.904);
+  font-family: cursive;
+}
+form {
+  background-color: #f4f4f481;
+  padding: 10px;
+}
+strong {
+  color: rgb(150, 150, 150);
+}
+label {
+  color: rgba(255, 255, 255, 0.904);
+  width: 100%;
+  font-size: 20px;
+  font-family: cursive;
+}
+#name {
+  font-size: 20px;
+  width: 40%;
+  margin-top: 4px;
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+}
+#name:focus {
+  outline: none;
+  background-color: #f5f5f5;
+}
+#name:hover {
+  background-color: #f1f1f1;
+}
+#name {
+  font-family: cursive;
+}
+#path {
+  font-size: 20px;
+  font-family: cursive;
+  display: flex;
+  width: 41%;
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+#seq {
+  font-size: 20px;
+  font-family: cursive;
+  border: none;
+  display: flex;
+  width: 41%;
+  padding: 4px;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+.ho:focus {
+  background-color: #f1f1f1;
+}
+.ho:hover {
+  cursor: pointer;
+}
+#submit {
+  color: black;
+  margin-left: 20px;
+  font-size: 20px;
+  padding: 7px 20px 7px 20px;
+  border-radius: 10px;
+  background-color: #ffb700f1;
+  font-family: cursive;
+  border: none;
+}
+#submit:hover {
+  border-radius: 13px;
+  font-weight: bold;
+  background-color: #ffaa00dd;
+  cursor: pointer;
+}
+#dd {
+  display: flex;
+  
+}
+#blessed {
+  margin-right: 5px;
+  transform: translatey(3px);
+}
+#mg {
+  float: right;
+  transform: translateY(-90px);
+  margin-right: 20px;
+}

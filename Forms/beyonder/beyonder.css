@@ -1,0 +1,38 @@
+body {
+  font-family: cursive;
+  min-height: 94vh;
+  background-image: url("../photos/gray.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#mg {
+  float: right;
+  transform: translateY(-90px);
+  margin-right: 20px;
+}
+strong {
+  color: rgb(150, 150, 150);
+}
+
+.lin {
+    text-decoration: none;
+    color: #ffb700f1;
+}
+.lin:hover {
+    color: #ffaa00dd;
+}
+.reset {
+      color: black;
+  margin-left: 20px;
+  font-size: 20px;
+  padding: 7px 30px 7px 30px;
+  border-radius: 10px;
+  background-color: #ffb700f1;
+  text-decoration: none;
+}
+.reset:hover {
+  border-radius: 13px;
+  font-weight: bold;
+  background-color: #ffaa00dd;
+}
